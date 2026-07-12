@@ -1,0 +1,47 @@
+# Datasets (descargar por separado)
+inria/
+datasets/
+airbusdata/
+airbus-subset-8/
+persons/
+yolo-labels/
+*.tar
+*.zip
+*.7z
+
+# Entornos y caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Pesos, checkpoints y formatos de modelos
+*.pt
+*.pth
+*.weights
+*.ckpt
+*.onnx
+weights/
+
+# Resultados generados
+runs/
+saved_patches/
+outputs/
+checkpoints/
+semillas_biggan/
+
+# Multimedia pesada y documentos personales
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.docx
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

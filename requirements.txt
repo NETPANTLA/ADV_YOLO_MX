@@ -1,0 +1,12 @@
+numpy
+Pillow
+opencv-python
+pi-heif
+torch
+torchvision
+ultralytics
+tqdm
+matplotlib
+tensorboard
+tensorboardX
+pytorch-pretrained-biggan
